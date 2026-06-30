@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+scikit-optimize
+matplotlib
+anthropic>=0.20.0
+jinja2
+pyyaml
+pytest
+joblib

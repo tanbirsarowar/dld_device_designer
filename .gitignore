@@ -1,0 +1,71 @@
+# ============================================================
+# Large artifacts -> archived on Zenodo (see README "Data and models")
+# ============================================================
+Raw Data/DLD Data Labeled/
+Raw Data/DLD Data Unlabeled/
+models/saved/trajectory_rf.pkl
+
+# ============================================================
+# Secrets and local tool state  (NEVER commit)
+# ============================================================
+.claude/
+*.env
+.env
+
+# ============================================================
+# Python / Jupyter caches
+# ============================================================
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# OS / archive junk
+# ============================================================
+.DS_Store
+**/.DS_Store
+__MACOSX/
+**/__MACOSX/
+
+# ============================================================
+# Out of scope for this reproducibility repository
+# (framework, figures, manuscript, and CAD output live elsewhere)
+# ============================================================
+cad/
+ai_assist/
+optimization/
+visualization/
+figures/
+results/
+tests/
+config/
+unpacked/
+_docx_scripts/
+Elizabeth Chen WSU REU Code/
+manuscript_v1.docx
+manuscript_v2.docx
+manuscript_text.txt
+MANUSCRIPT_PLAN.md
+IMPLEMENTATION_LOG.md
+FIGURES_GUIDE.md
+fig1.py
+generate_fig1.py
+generate_fig2.py
+generate_fig4.py
+generate_fig6.py
+generate_fig7.py
+generate_fig8.py
+generate_fig9.py
+generate_fig10.py
+generate_fig11.py
+run_optimizer.py
+run_cad_generator.py
+run_ai_assist.py
+run_build123d_views.py
+extract_text.py
+update_manuscript.py
+add_fig_refs.py
+italicize_plain.py
+italicize_vars.py
